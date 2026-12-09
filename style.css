@@ -500,3 +500,8 @@ picture.pic{display:contents}
 .pay-table td:last-child,.pay-table th:last-child{text-align:right;white-space:nowrap}
 .pay-table td:last-child strong{color:var(--green);font-family:var(--font-head);font-size:1.05rem}
 @media (max-width:720px){.pay-table th,.pay-table td{padding:12px 12px;font-size:.88rem}.pay-table td:last-child{white-space:normal}}
+
+/* Alternate payment plan */
+.plan-alt{margin-top:18px;background:var(--sand);border-left:5px solid var(--gold);border-radius:12px;padding:18px 22px}
+.plan-alt h3{font-size:1.1rem;margin:0 0 6px}
+.plan-alt p{margin:0;font-size:.95rem;color:var(--ink)}
