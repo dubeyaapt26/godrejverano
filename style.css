@@ -506,3 +506,9 @@ picture.pic{display:contents}
 .plan-alt h3{font-size:1.1rem;margin:0 0 6px}
 .plan-alt p{margin:0;font-size:.95rem;color:var(--ink)}
 .rera__text h2{font-size:1.35rem;margin-bottom:8px}
+.pay-table td.pay-b{font-weight:700;color:var(--teal);white-space:nowrap;width:1%}
+.pay-table tr.pay-block td{border-top:2px solid var(--line)}
+.pay-table td:nth-child(3),.pay-table th:nth-child(3){text-align:right;white-space:nowrap}
+.pay-table td:last-child,.pay-table th:last-child{text-align:right;color:var(--muted)}
+@media (max-width:720px){.pay-table td.pay-b{font-size:.78rem}}
+@media (max-width:720px){.pay-table th:last-child,.pay-table td:last-child{display:none}.pay-table td.pay-b{padding-right:4px}}
