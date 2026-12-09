@@ -6,7 +6,7 @@
 - Status: launched, bookings and site visits open
 - Developer: Godrej Properties Limited (NSE/BSE listed)
 - Location: Sector 63A, Village Ullawas, off Golf Course Extension Road, Gurugram
-- Land: 11.36 acres bought outright in March 2026; Phase 1 registered with HRERA on 9.65 acres
+- Land: 11.36 acres bought outright in March 2026, Sectors 60 and 63A, Village Ullawas; Phase 1 registered with HRERA on 9.65 acres, 1.70 acre future phase; land cost Rs 1,035.63 Cr per HRERA filing
 - Towers: 4 residential towers, G+39 (Towers 1 and 4) and G+40 (Towers 2 and 3), 4 apartments per floor
 - Homes: 624 residential units plus 6 shops
 - Clubhouses: 3 (about 2 lakh sq ft total club area), more than 80 percent of the plot open
@@ -27,7 +27,9 @@
 - Specifications: https://godrejverano.org/#specs
 - Gallery: https://godrejverano.org/#gallery
 - Location and travel times: https://godrejverano.org/#location
+- Why Sector 63A: https://godrejverano.org/#sector63a
 - Payment plan and booking process: https://godrejverano.org/#payment
+- Developer, Godrej Properties: https://godrejverano.org/#developer
 - FAQ: https://godrejverano.org/#faq
 - Enquiry and brochure: https://godrejverano.org/#enquiry
 
