@@ -478,7 +478,7 @@ picture.pic{display:contents}
 .ov-timeline::before{content:"";position:absolute;left:10%;right:10%;top:9px;height:2px;background:var(--line)}
 .ov-timeline li{text-align:center;position:relative;padding-top:24px}
 .ov-timeline li::before{content:"";position:absolute;left:50%;top:3px;transform:translateX(-50%);width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line)}
-.ov-timeline li:nth-child(-n+2)::before{background:var(--teal)}
+.ov-timeline li:nth-child(-n+4)::before{background:var(--teal)}
 .ov-timeline b{display:block;font-size:.85rem;color:var(--green)}
 .ov-timeline span{font-size:.74rem;color:var(--muted);line-height:1.25;display:block}
 @media (max-width:720px){
